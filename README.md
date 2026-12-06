@@ -1,22 +1,55 @@
+<div align="center">
 
-## 👋 Hi, I’m @aniabraham
-  Currently working as a full stack software developer for a fintech. Trying to make the world a better place by writing one line of code at a time! 💯
- 
-## 👀 Tech Stack
-  - Angular
-  - Node.js
-  - Typescript
-  - Javascript
-  - Android
-  - Flutter
+# Hi, I'm Ani Abraham 👋
 
-## ☁️ Cloud Stack
-  - AWS EC2, Lambda, Elastic Container Service, Cloudwatch, Security Groups, S3, Cloud Formation, IAM
+### Senior Software Engineer · Backend APIs, Cloud Platforms & Fintech
 
-## 📫 How to reach me
-  - [LinkedIn](https://www.linkedin.com/in/abrahamani)
+**Node.js · TypeScript · AWS · API Gateway (Kong) · Payments & Integrations**
 
-<!---
-aniabraham/aniabraham is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
----> 
+I design and build secure, scalable APIs and cloud microservices for fintech:<br>
+the services that move payments, messages and data reliably.
+
+[![Connect with Ani Abraham on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahamani)
+![Based in Dallas-Fort Worth, Texas](https://img.shields.io/badge/Dallas--Fort_Worth,_TX-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+</div>
+
+---
+
+## 👨‍💻 About me
+
+- 🏦 Senior Software Engineer on an **API & platform team** at a fintech
+- ⚙️ Build and run **Node.js / TypeScript microservices on AWS**
+- 🔐 Work on **API governance** with Kong Gateway and **access control** with IAM scopes and claims
+- 💳 Build the **payments integration layer** and **customer communications** (SMS, email, webhooks)
+- 📱 Background in **full-stack and mobile** development with Angular, Android and Flutter
+- 🤖 Currently exploring **AI-powered products** and running LLMs locally
+
+## 🤝 How I can help
+
+| If you need… | I can help with… |
+| --- | --- |
+| **APIs that scale** | REST API design, API gateway setup and governance with Kong |
+| **Secure access** | Authentication and authorization using IAM, scopes and claims |
+| **Backend services** | Node.js / TypeScript microservices that are tested and easy to maintain |
+| **AWS cloud** | Lambda, ECS, EC2, S3, CloudWatch, CloudFormation, IAM and security groups |
+| **Fintech integrations** | Payment provider integrations, webhooks, SMS and email notifications |
+| **Web & mobile apps** | Angular front ends and Flutter / Android mobile apps |
+
+## 🧰 Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,aws,angular,flutter,dart,androidstudio,git,github&theme=dark" />
+  <img alt="Tech stack: TypeScript, JavaScript, Node.js, AWS, Angular, Flutter, Dart, Android, Git and GitHub" src="https://skillicons.dev/icons?i=ts,js,nodejs,aws,angular,flutter,dart,androidstudio,git,github&theme=light" />
+</picture>
+
+**Languages:** TypeScript, JavaScript, Dart<br>
+**Backend:** Node.js, REST APIs, microservices<br>
+**API & security:** Kong Gateway, IAM, scopes and claims<br>
+**Cloud:** AWS (Lambda, ECS, EC2, S3, CloudWatch, CloudFormation, IAM)<br>
+**Front end & mobile:** Angular, Flutter, Android
+
+## 📫 Let's connect
+
+I'm always happy to talk about **API design, platform engineering, fintech and AI**.<br>
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/abrahamani).
