@@ -36,6 +36,20 @@ the services that move payments, messages and data reliably.
 | **Fintech integrations** | Payment provider integrations, webhooks, SMS and email notifications |
 | **Web & mobile apps** | Angular front ends and Flutter / Android mobile apps |
 
+## 🚀 Side projects
+
+### [Minnamini](https://minnamini.com) · online jewelry store
+
+**Live and generating revenue.** A store for jewelry and accessories made in India, which I designed, built and run end to end.
+
+- 🛒 **Storefront and checkout** with Stripe, including sales tax, gift cards, verified-buyer reviews and back-in-stock alerts
+- 🔒 **No overselling:** stock is reserved atomically during checkout, which matters when many pieces are one of a kind
+- 📱 **In-person sales** at pop-ups from a phone, using the same stock as the website
+- 🧑‍💼 **Custom admin** for products, inventory, orders, shipping and analytics
+- ✅ **Production-grade delivery:** 500+ automated tests, a staging environment, end-to-end tests before each release, and monitoring
+
+**Stack:** TypeScript, Astro, Tailwind CSS, Cloudflare Workers, D1 (SQLite), R2, Stripe, Resend, Vitest, Playwright, GitHub Actions
+
 ## 🧰 Tech stack
 
 <picture>
@@ -46,8 +60,8 @@ the services that move payments, messages and data reliably.
 **Languages:** TypeScript, JavaScript, Dart<br>
 **Backend:** Node.js, REST APIs, microservices<br>
 **API & security:** Kong Gateway, IAM, scopes and claims<br>
-**Cloud:** AWS (Lambda, ECS, EC2, S3, CloudWatch, CloudFormation, IAM)<br>
-**Front end & mobile:** Angular, Flutter, Android
+**Cloud:** AWS (Lambda, ECS, EC2, S3, CloudWatch, CloudFormation, IAM), Cloudflare (Workers, D1, R2)<br>
+**Front end & mobile:** Angular, Astro, Tailwind CSS, Flutter, Android
 
 ## 📫 Let's connect
 
