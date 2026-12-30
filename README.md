@@ -40,7 +40,7 @@ the services that move payments, messages and data reliably.
 
 ### [Minnamini](https://minnamini.com) · online jewelry store
 
-**Live and generating revenue.** A store for jewelry and accessories made in India, which I designed, built and run end to end.
+**Live and generating revenue.** A store for jewelry and accessories made in India. I designed and built all the software behind it.
 
 - 🛒 **Storefront and checkout** with Stripe, including sales tax, gift cards, verified-buyer reviews and back-in-stock alerts
 - 🔒 **No overselling:** stock is reserved atomically during checkout, which matters when many pieces are one of a kind
