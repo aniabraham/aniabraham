@@ -38,15 +38,21 @@ the services that move payments, messages and data reliably.
 
 ## 🚀 Side projects
 
-### [Minnamini](https://minnamini.com) · online jewelry store
+### [Minnamini](https://minnamini.com) · serverless commerce platform
 
-**Live and generating revenue.** A store for jewelry and accessories made in India. I designed and built all the software behind it.
+**Live and generating revenue.** I architected and built the full platform behind an online and in-person jewelry store: storefront, payments, inventory, point of sale and admin.
 
-- 🛒 **Storefront and checkout** with Stripe, including sales tax, gift cards, verified-buyer reviews and back-in-stock alerts
-- 🔒 **No overselling:** stock is reserved atomically during checkout, which matters when many pieces are one of a kind
-- 📱 **In-person sales** at pop-ups from a phone, using the same stock as the website
-- 🧑‍💼 **Custom admin** for products, inventory, orders, shipping and analytics
-- ✅ **Production-grade delivery:** 500+ automated tests, a staging environment, end-to-end tests before each release, and monitoring
+| 26 | 580+ | 5.0 ★ | 1 |
+| :---: | :---: | :---: | :---: |
+| production releases in 10 weeks | automated tests | from 28 verified buyer reviews (Dec 2026) | edge Worker, with no servers to manage |
+
+**Key architecture decisions**
+
+- 🔒 **Overselling blocked at the database.** Stock is reserved in one atomic transaction, and database constraints reject the loser when two shoppers race for the last piece.
+- 🔁 **Idempotent payment webhooks.** Each Stripe event and its order, stock and gift card updates commit together, so a repeated delivery changes nothing.
+- 🧭 **Clear data ownership.** Stripe owns the catalog and payments; D1 owns stock and orders. Catalog changes are validated before they publish, so a bad edit never replaces the last good version.
+- 🩺 **Self-healing by design.** Scheduled jobs release abandoned stock and compare Stripe payments with recorded orders every 15 minutes, with alerts and a heartbeat monitor.
+- 🚦 **Gated delivery.** Every change passes automated tests, then end-to-end tests on staging, before it can be promoted to production.
 
 **Stack:** TypeScript, Astro, Tailwind CSS, Cloudflare Workers, D1 (SQLite), R2, Stripe, Resend, Vitest, Playwright, GitHub Actions
 
